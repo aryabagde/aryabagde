@@ -17,7 +17,7 @@
 &rarr; 🔬 Building ML projects and writing about what I learn <br /> 
 &rarr; 💥 Contributor at <b>SWOC 2.0</b> <br /> 
 &rarr; ✍️ I write tech articles on Medium <br /> 
-&rarr; 📩 Email — <a href="mailto:akruyhau@gmail.com">akruyhau@gmail.com</a> <br /> 
+&rarr; 📩 Email — <a href="mailto:arya.work.bagde@gmail.com">akruyhau@gmail.com</a> <br /> 
 &rarr; 📚 Medium Blog — <a href="https://medium.com/@aryabagde">medium.com/@aryabagde</a> <br />
 </p>
 <br />
