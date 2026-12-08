@@ -132,59 +132,6 @@
 
 <br />
 
-## <p align="center">🏙️ My Contribution Skyline</p>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/aryabagde/aryabagde/output/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
-</p>
-
-<br />
-
-## <p align="center">🎮 Beat My AI</p>
-
-<p align="center">
-Think you can outsmart a minimax bot? Play Tic-Tac-Toe against my unbeatable AI 👇
-</p>
-
-<p align="center">
-<a href="https://aryabagde.github.io/tic-tac-toe-ai/">
-<img src="https://img.shields.io/badge/▶%20Play%20Now-9EE34F?style=for-the-badge&logoColor=black" alt="play the game" />
-</a>
-</p>
-
-<br />
-
-## <p align="center">📌 Featured Projects</p>
-
-<p align="center">
-
-| Project | Description | Tech |
-| :--- | :--- | :--- |
-| [**Project One**](https://github.com/aryabagde/project-one) | Short one-line description of what it does | `Python` `OpenCV` |
-| [**Project Two**](https://github.com/aryabagde/project-two) | Short one-line description of what it does | `MERN` |
-| [**Project Three**](https://github.com/aryabagde/project-three) | Short one-line description of what it does | `Python` `scikit-learn` |
-
-</p>
-
-<br />
-
-## <p align="center">🧭 Currently Exploring</p>
-
-<p align="center">
-
-| Stage | Focus | Status |
-| :---: | :--- | :---: |
-| 📊 | Data Analysis with Pandas & NumPy | ✅ Done |
-| 🤖 | Core Machine Learning (scikit-learn) | 🔄 In Progress |
-| 🧠 | Deep Learning & Neural Networks | 🔄 In Progress |
-| 👁️ | Computer Vision with OpenCV | 🔄 In Progress |
-| 💬 | Natural Language Processing | 🎯 Next Up |
-| 🚀 | Model Deployment (Flask / Streamlit) | 🎯 Next Up |
-
-</p>
-
-<br />
-
 ## <p align="center">📝 Latest From My Blog</p>
 
 <!-- BLOG-POST-LIST:START -->
