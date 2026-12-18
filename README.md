@@ -114,13 +114,14 @@
 <br />
 
 
-## <p align="center">📈 Contribution Graph</p>
+<!--## <p align="center">📈 Contribution Graph</p>
 
 <p align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=aryabagde&theme=react-dark&hide_border=true&area=true" alt="activity graph" />
 </p>
 
 <br />
+-->
 
 ## <p align="center">🟡 Pac-Man eating everything </p>
 
@@ -133,7 +134,7 @@
 </p>
 
 <br />
-
+<!--
 ## <p align="center">🧱 …and Breakout Smashing everything </p>
 
 <p align="center">
@@ -145,6 +146,7 @@
 </p>
 
 <br />
+-->
 
 ## <p align="center">📊 My GitHub Metrics</p>
 
