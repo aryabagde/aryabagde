@@ -98,15 +98,15 @@
 ## <p align="center">⚡ Competitive Programming Profiles</p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/YOUR_USERNAME/">
+  <a href="https://leetcode.com/u/akruyhau/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode">
   </a> &nbsp
 
-  <a href="https://www.hackerrank.com/YOUR_USERNAME">
+  <a href="https://www.hackerrank.com/profile/akruyhau">
     <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank">
   </a> &nbsp
 
-  <a href="https://codeforces.com/profile/YOUR_USERNAME">
+  <a href="https://codeforces.com/profile/codomodo">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces">
   </a>
 </p>
