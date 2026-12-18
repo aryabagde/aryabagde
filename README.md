@@ -92,6 +92,28 @@
 
 <br />
 
+
+<br />
+
+## <p align="center">⚡ Competitive Programming Profiles</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/YOUR_USERNAME/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode">
+  </a> &nbsp
+
+  <a href="https://www.hackerrank.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank">
+  </a> &nbsp
+
+  <a href="https://codeforces.com/profile/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces">
+  </a>
+</p>
+
+<br />
+
+
 ## <p align="center">📈 Contribution Graph</p>
 
 <p align="center">
@@ -132,15 +154,16 @@
 
 <br />
 
-## <p align="center">📝 Latest From My Blog</p>
+<!--## <p align="center">📝 Latest From My Blog</p>
 
 <!-- BLOG-POST-LIST:START -->
-- [Difference between AI, ML and DL](https://medium.com/@aryabagde/difference-between-ai-ml-and-dl-a84fbb9cb4e0?source=rss-14e0740cf050------2)
+<!--- [Difference between AI, ML and DL](https://medium.com/@aryabagde/difference-between-ai-ml-and-dl-a84fbb9cb4e0?source=rss-14e0740cf050------2)
 <!-- BLOG-POST-LIST:END -->
 
-<p align="center"><a href="https://medium.com/@aryabagde">➡️ Read more on Medium</a></p>
+<!-- <p align="center"><a href="https://medium.com/@aryabagde">➡️ Read more on Medium</a></p>
 
-<br />
+<br /> 
+-->
 
 ## <p align="center">☎ Contact</p>
 
